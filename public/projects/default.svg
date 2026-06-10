@@ -1,0 +1,46 @@
+<svg width="960" height="540" viewBox="0 0 960 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="960" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E8F7EA"/>
+      <stop offset="0.48" stop-color="#CDEED6"/>
+      <stop offset="1" stop-color="#16422C"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="143" y1="169" x2="809" y2="444" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#76B947"/>
+      <stop offset="1" stop-color="#1D6B3A"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="142" y1="70" x2="817" y2="469" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#F6FFF8" stop-opacity="0.74"/>
+    </linearGradient>
+    <filter id="shadow" x="106" y="50" width="748" height="455" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="18"/>
+      <feGaussianBlur stdDeviation="22"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.027 0 0 0 0 0.188 0 0 0 0 0.102 0 0 0 0.25 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_2"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_2" result="shape"/>
+    </filter>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky)"/>
+  <path d="M0 420C96 385 143 398 226 427C314 458 386 490 500 450C613 411 676 339 797 368C873 386 916 424 960 459V540H0V420Z" fill="#0F5A36"/>
+  <path d="M0 371C92 331 164 336 241 366C324 399 414 438 520 394C629 349 686 282 805 308C875 323 923 357 960 389V540H0V371Z" fill="url(#leaf)" opacity="0.92"/>
+  <circle cx="785" cy="108" r="82" fill="#F7D66A" opacity="0.9"/>
+  <g filter="url(#shadow)">
+    <rect x="142" y="70" width="676" height="363" rx="26" fill="url(#panel)"/>
+    <rect x="163" y="94" width="634" height="315" rx="18" fill="#F4FFF6"/>
+    <path d="M163 322C245 270 306 290 382 322C458 354 536 395 633 341C700 303 735 277 797 286V391C797 401 789 409 779 409H181C171 409 163 401 163 391V322Z" fill="#2D8C4E"/>
+    <path d="M163 306C238 250 307 260 388 292C468 324 542 360 638 308C703 273 738 249 797 260V391C797 401 789 409 779 409H181C171 409 163 401 163 391V306Z" fill="#74B84A"/>
+    <rect x="205" y="131" width="178" height="18" rx="9" fill="#1F6B3E"/>
+    <rect x="205" y="164" width="286" height="12" rx="6" fill="#76A782"/>
+    <rect x="205" y="187" width="220" height="12" rx="6" fill="#9CC8A5"/>
+    <rect x="205" y="230" width="126" height="38" rx="19" fill="#1F6B3E"/>
+    <rect x="604" y="137" width="120" height="120" rx="60" fill="#DCEFD8"/>
+    <path d="M664 164C692 191 695 224 666 249C638 224 636 190 664 164Z" fill="#2E8B4A"/>
+    <path d="M633 190C666 190 688 210 688 247C650 247 628 225 633 190Z" fill="#76B947"/>
+    <path d="M695 190C662 190 640 210 640 247C678 247 700 225 695 190Z" fill="#5BAA45"/>
+  </g>
+  <text x="480" y="490" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#F5FFF6">My Garden</text>
+</svg>
