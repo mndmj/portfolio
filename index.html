@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <!-- SEO Meta Tags -->
-    <title>Muhammad Nasrullah | Creative Web Developer Portfolio</title>
+    <title>Arul -- Web Developer</title>
     <meta name="description" content="Portfolio of Muhammad Nasrullah — a creative web developer specializing in modern, interactive, and performant web experiences. Explore projects, skills, and more." />
     <meta name="keywords" content="web developer, portfolio, frontend, fullstack, TypeScript, React, creative developer" />
     <meta name="author" content="Muhammad Nasrullah" />
@@ -19,20 +19,10 @@
     <!-- Google Fonts: Inter + JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
   </head>
   <body>
-    <!-- Premium Loader (Tailwind) -->
-    <div id="page-loader" class="fixed inset-0 z-[99999] bg-[#050508] flex items-center justify-center font-heading transition-transform duration-[1200ms] ease-[cubic-bezier(0.76,0,0.24,1)] [&.hidden]:-translate-y-full group">
-      <div class="flex flex-col items-center transition-opacity duration-500 ease-out group-[.hidden]:opacity-0">
-        <div class="flex items-start text-[15vw] md:text-[10rem] font-extrabold text-[#f0f0f5] leading-none mb-2">
-          <div id="loader-num">0</div><span class="text-[0.4em] text-purple-500 mt-[0.15em] ml-[0.1em]">%</span>
-        </div>
-        <div class="font-mono text-sm text-[#6b6b80] tracking-[0.3em] uppercase animate-loader-pulse">Loading</div>
-      </div>
-    </div>
-
-    <div id="app"></div>
-    <script type="module" src="/src/main.ts"></script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
